@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Remonty maszyn i regeneracja serwonapędów ISD401 | TTserwis Wieprz, Żywiec</title>
+<meta name="description" content="Regeneracja serwonapędów ISD401 do etykieciarek Krones, remonty serwosilników, przekładni i pomp próżniowych. Naprawa w zakładzie klienta albo w warsztacie w Wieprzu. Darmowa wycena.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-tel-800.webp" imagesrcset="img/hero-tel-800.webp 800w, img/hero-tel-1200.webp 1200w, img/hero-tel-1600.webp 1600w" imagesizes="(max-aspect-ratio: 2/3) 67vh, 100vw" media="(max-width: 760px)">
+<link rel="preload" as="image" href="img/hero-2000.webp" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2000.webp 2000w, img/hero-2600.webp 2600w" imagesizes="100vw" media="(min-width: 761px)">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-ext-700-normal.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0100-024F}
+:root{--red:#D2290F;--red-d:#B5270D;--red-l:#E52C12;--gr:#2B2C2D;--gr2:#404140;--mut:#5E6064;--line:#D9DBDF;--bg2:#F1F2F4;--dark:#17181A;--head:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--gr);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:700;line-height:1.12;margin:0;color:var(--gr);letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:21px;font-weight:600;line-height:1.25}
+p{margin:0 0 1em}
+.wrap{width:min(1240px,100% - 40px);margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:4px;font:600 16px/1 Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--gr)}
+.btn-dark{border-color:var(--gr);color:var(--gr)}
+.btn-dark:hover{background:var(--gr);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* naglowek */
+.top{position:sticky;top:0;z-index:50;height:var(--head);background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:block;width:190px;flex:none}
+.logo img{width:100%;height:auto}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{text-decoration:none;font-weight:600;font-size:15px;color:var(--gr2);padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--red)}
+.menu .en{font-size:13px;color:var(--mut);border:1px solid var(--line);padding:4px 7px;border-radius:3px}
+.top .tel{display:inline-flex;align-items:center;gap:8px;font:700 17px/1 Archivo,sans-serif;color:var(--gr);text-decoration:none;white-space:nowrap}
+.top .tel svg{width:20px;height:20px;color:var(--red)}
+.burger{display:none;width:46px;height:46px;border:0;background:none;padding:10px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;height:2px;background:var(--gr);margin:6px 0;transition:transform .25s,opacity .25s}
+.open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.open .burger span:nth-child(2){opacity:0}
+.open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{padding:0;position:relative;min-height:calc(100svh - var(--head));display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--dark)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:62% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.93) 0%,rgba(18,19,21,.84) 38%,rgba(18,19,21,.35) 64%,rgba(18,19,21,0) 82%)}
+.hero .wrap{position:relative;z-index:2;padding:56px 0 64px}
+.hero-txt{max-width:640px}
+.hero h1{color:#fff;font-size:clamp(34px,4.3vw,60px);line-height:1.06}
+.hero h1 span{display:block;color:#fff}
+.hero .lead{font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:rgba(255,255,255,.88);margin:24px 0 32px;max-width:530px}
+.hero-btn{display:flex;flex-wrap:wrap;gap:14px}
+.hero .wezly{display:block;width:150px;height:30px;margin:0 0 26px;color:#fff}
+.miejsce{margin-top:28px;font-size:15px;color:rgba(255,255,255,.7)}
+
+/* motyw: wezly z logo */
+.wezly{color:var(--gr2)}
+.w-ln{fill:none;stroke:currentColor;stroke-width:2}
+.w-wz{fill:currentColor}
+.w-sr{fill:#E52C12}
+
+/* marki */
+.marki{background:var(--bg2);border-bottom:1px solid var(--line)}
+.marki .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:22px 0}
+.marki p{margin:0;font-weight:600;color:var(--gr2);font-size:15px}
+.marki ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0;font:600 17px/1.3 Archivo,sans-serif;color:var(--gr)}
+
+/* sekcje */
+section{padding:clamp(72px,9vw,128px) 0}
+.sek-h{display:grid;gap:18px;max-width:760px;margin-bottom:clamp(36px,5vw,60px)}
+.sek-h p{font-size:18px;color:var(--mut);margin:0}
+.sep{display:flex;align-items:center;gap:0;margin:0 0 22px}
+.sep svg{width:112px;height:24px}
+
+/* oferta */
+.oferta-g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px);align-items:start}
+.oferta-g .sek-h{margin:0;position:sticky;top:calc(var(--head) + 40px)}
+.uslugi{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.uslugi li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:26px 0;border-bottom:1px solid var(--line)}
+.uslugi li svg{width:40px;height:40px;margin-top:2px}
+.uslugi h3{margin-bottom:6px}
+.uslugi p{margin:0;color:var(--mut);font-size:16px}
+
+/* ISD401 */
+.isd{background:var(--bg2)}
+.isd-g{display:grid;grid-template-columns:minmax(0,520px) 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.isd-foto{position:relative;background:#fff;border:1px solid var(--line)}
+.isd-foto img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.isd-foto figcaption{position:absolute;left:0;bottom:0;background:#fff;padding:10px 16px;font:600 14px/1.3 Inter,sans-serif;color:var(--gr2);border-top:1px solid var(--line);border-right:1px solid var(--line)}
+.isd h2{margin-bottom:22px}
+.isd .txt>p{color:var(--gr2)}
+.kroki{list-style:none;margin:28px 0 34px;padding:0;display:grid;gap:0;border-left:2px solid var(--gr2)}
+.kroki li{position:relative;padding:0 0 18px 26px;color:var(--gr)}
+.kroki li:last-child{padding-bottom:0}
+.kroki li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gr2)}
+.kroki li:last-child::before{background:var(--red-l);box-shadow:0 0 0 4px rgba(229,44,18,.18)}
+.kroki b{font-weight:600}
+
+/* realizacje */
+.real-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(32px,4vw,48px)}
+.real-top .sek-h{margin:0}
+.strz{display:flex;gap:10px;flex:none}
+.strz button{width:52px;height:52px;border:1.5px solid var(--gr);background:#fff;border-radius:50%;cursor:pointer;display:grid;place-items:center;color:var(--gr);transition:background .2s,color .2s}
+.strz button:hover{background:var(--gr);color:#fff}
+.strz svg{width:20px;height:20px}
+.tasma{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*24px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab;user-select:none}
+.tasma::-webkit-scrollbar{display:none}
+.tasma.ciag{cursor:grabbing;scroll-snap-type:none}
+.karta{scroll-snap-align:start;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.karta .fot{aspect-ratio:4/5;display:grid;place-items:center;padding:22px;background:#fff;border-bottom:1px solid var(--line)}
+.karta .fot img{max-height:100%;width:auto;max-width:100%;object-fit:contain;pointer-events:none}
+.karta .fot.pelne{padding:0}
+.karta .fot.pelne img{width:100%;height:100%;object-fit:cover}
+.karta .opis{padding:22px 22px 26px}
+.karta h3{font-size:19px;margin-bottom:4px}
+.karta .typ{font-size:13px;color:var(--mut);margin:0 0 16px;word-break:break-word}
+.droga{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.5}
+.droga li{position:relative;padding-left:22px}
+.droga li+li{margin-top:12px}
+.droga li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--gr2)}
+.droga li+li::after{content:"";position:absolute;left:4px;top:-14px;height:20px;border-left:1.5px solid var(--gr2)}
+.droga li:last-child::before{background:var(--red-l)}
+.droga b{display:block;font-size:12px;font-weight:600;color:var(--mut);letter-spacing:.02em}
+
+/* usterki - ciemna */
+.usterki{background:var(--dark);color:#fff}
+.usterki h2{color:#fff}
+.usterki .sek-h p{color:rgba(255,255,255,.72)}
+.usterki .wezly{color:#B9BBBF}
+.siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.siatka figure{margin:0;background:#000;border:1px solid #2C2E31}
+.siatka .fot{aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden}
+.siatka img{max-height:100%;width:auto;object-fit:contain}
+.siatka figcaption{padding:14px 16px 16px;font-size:15px;line-height:1.4;color:rgba(255,255,255,.86);border-top:1px solid #2C2E31}
+.usterki .dalej{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:44px;padding-top:32px;border-top:1px solid #2C2E31}
+.usterki .dalej p{margin:0;max-width:640px;color:rgba(255,255,255,.85)}
+
+/* o nas */
+.onas-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.onas blockquote{margin:0;font:700 clamp(32px,4vw,52px)/1.08 Archivo,sans-serif;color:var(--gr)}
+.onas blockquote span{display:block;color:var(--gr)}
+.onas .podpis{margin-top:22px;color:var(--mut)}
+.filary{display:grid;gap:0;border-top:1px solid var(--line)}
+.filary div{padding:24px 0;border-bottom:1px solid var(--line)}
+.filary h3{margin-bottom:6px}
+.filary p{margin:0;color:var(--mut);font-size:16px}
+
+/* kontakt */
+.kontakt{background:var(--bg2)}
+.kontakt-g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px);align-items:start}
+.dane{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px}
+.dane li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start}
+.dane svg{width:22px;height:22px;color:var(--red);margin-top:2px}
+.dane a{text-decoration:none;font-weight:600}
+.dane a:hover{text-decoration:underline}
+.dane small{display:block;color:var(--mut);font-size:14px}
+form{background:#fff;border:1px solid var(--line);padding:clamp(22px,3.5vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form h3{grid-column:1/-1;margin-bottom:4px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--gr2)}
+label.cala{grid-column:1/-1}
+input,textarea{font:400 16px/1.4 Inter,sans-serif;color:var(--gr);border:1.5px solid #C5C8CD;border-radius:4px;padding:13px 14px;background:#fff;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--gr2);box-shadow:0 0 0 3px rgba(64,65,64,.15)}
+textarea{min-height:130px;resize:vertical}
+.form-dol{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.form-dol p{margin:0;font-size:14px;color:var(--mut);flex:1 1 240px}
+.info{grid-column:1/-1;margin:0;padding:12px 14px;background:var(--bg2);border-left:3px solid var(--gr2);font-size:15px}
+
+/* stopka */
+footer{background:#fff;border-top:1px solid var(--line);padding:56px 0 28px;font-size:15px;color:var(--gr2)}
+.stopka-g{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+.stopka-g img{width:180px}
+footer h4{font:600 15px/1.3 Archivo,sans-serif;margin:0 0 10px;color:var(--gr)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.stopka-d{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.stopka-d p{margin:0}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (min-width:2200px){
+ .wrap{width:min(1560px,100% - 80px)}
+ body{font-size:18px}
+}
+@media (max-width:1180px){
+ .menu{gap:20px}
+ .top .tel span{display:none}
+ .tasma{grid-auto-columns:calc((100% - 2*24px)/3)}
+}
+@media (max-width:980px){
+ :root{--head:64px}
+ .logo{width:164px}
+ .burger{display:block}
+ .menu{position:fixed;top:var(--head);left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 32px;transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s;overflow-y:auto}
+ .open .menu{transform:none;visibility:visible}
+ .menu a{font:600 22px/1.2 Archivo,sans-serif;color:var(--gr);padding:18px 0;border-bottom:1px solid var(--line)}
+ .menu a:hover{border-color:var(--line)}
+ .menu .en{align-self:flex-start;margin-top:18px;font-size:15px;padding:6px 10px;border:1px solid var(--line)}
+ .top .tel{margin-left:auto}
+ .oferta-g,.isd-g,.onas-g,.kontakt-g{grid-template-columns:1fr}
+ .oferta-g .sek-h{position:static}
+ .isd-foto{max-width:520px}
+ .siatka{grid-template-columns:repeat(2,1fr)}
+ .stopka-g{grid-template-columns:1fr 1fr}
+ .stopka-g>div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .wrap{width:calc(100% - 32px)}
+ .hero{align-items:flex-end;min-height:calc(100svh - var(--head))}
+ .hero picture img{object-position:50% 30%}
+ .hero::after{background:linear-gradient(0deg,rgba(18,19,21,.95) 0%,rgba(18,19,21,.86) 42%,rgba(18,19,21,.35) 68%,rgba(18,19,21,.05) 88%)}
+ .hero .wrap{padding:120px 0 28px}
+ .hero h1{font-size:clamp(29px,8.2vw,36px);line-height:1.08}
+ .hero .lead{font-size:16px;margin:14px 0 22px}
+ .hero .wezly{width:116px;height:24px;margin-bottom:14px}
+ .hero-btn{display:grid;gap:10px}
+ .hero-btn .btn{width:100%;min-height:50px}
+ .miejsce{display:none}
+ .marki ul{font-size:15px;gap:4px 16px}
+ .real-top{flex-direction:column;align-items:flex-start}
+ .strz{display:none}
+ .tasma{grid-auto-columns:82%;gap:14px;margin-right:-16px;padding-right:16px}
+ .karta .fot{aspect-ratio:1/1}
+ .siatka{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-16px;padding-right:16px;scrollbar-width:none}
+ .siatka::-webkit-scrollbar{display:none}
+ .siatka figure{scroll-snap-align:start}
+ form{grid-template-columns:1fr}
+ .stopka-g{grid-template-columns:1fr 1fr;gap:24px 18px}
+}
+@media (max-width:760px) and (max-height:700px){
+ .hero .wrap{padding-top:90px}
+ .hero h1{font-size:28px}
+ .hero .lead{font-size:15px;line-height:1.5}
+}
+@media (min-width:761px) and (max-height:820px){
+ .hero .wrap{padding:36px 0 40px}
+ .hero h1{font-size:clamp(34px,3.7vw,50px)}
+ .hero .wezly{margin-bottom:18px}
+ .hero .lead{margin:18px 0 26px}
+ .miejsce{margin-top:18px}
+}
+@media (max-width:380px){
+ .logo{width:140px}
+ .top .tel{font-size:15px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="wezly" viewBox="0 0 112 24">
+   <path class="w-ln" d="M4 15 L24 7 L46 14 L82 12"/>
+   <circle class="w-wz" cx="4" cy="15" r="3"/><circle class="w-wz" cx="24" cy="7" r="4.5"/><circle class="w-wz" cx="46" cy="14" r="5.5"/>
+   <path class="w-sr" fill-rule="evenodd" d="M99.71 10.81 L102.46 11.05 L102.46 12.95 L99.71 13.19 L98.67 16.04 L100.62 17.99 L99.40 19.45 L97.14 17.87 L94.51 19.38 L94.75 22.13 L92.88 22.46 L92.16 19.80 L89.18 19.27 L87.60 21.53 L85.95 20.58 L87.11 18.08 L85.16 15.76 L82.50 16.47 L81.85 14.68 L84.35 13.52 L84.35 10.48 L81.85 9.32 L82.50 7.53 L85.16 8.24 L87.11 5.92 L85.95 3.42 L87.60 2.47 L89.18 4.73 L92.16 4.20 L92.88 1.54 L94.75 1.87 L94.51 4.62 L97.14 6.13 L99.40 4.55 L100.62 6.01 L98.67 7.96Z M95.20 12 A3.2 3.2 0 1 0 88.80 12 A3.2 3.2 0 1 0 95.20 12Z"/>
+  </symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3z M3 6l9 7 9-7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="zab" viewBox="0 0 40 40"><path fill="#E52C12" fill-rule="evenodd" d="M33.34 17.93 L37.93 18.37 L37.93 21.63 L33.34 22.07 L31.55 26.99 L34.78 30.27 L32.68 32.77 L28.89 30.16 L24.35 32.78 L24.72 37.37 L21.51 37.94 L20.28 33.50 L15.12 32.59 L12.45 36.34 L9.62 34.71 L11.54 30.52 L8.17 26.50 L3.71 27.66 L2.60 24.60 L6.76 22.62 L6.76 17.38 L2.60 15.40 L3.71 12.34 L8.17 13.50 L11.54 9.48 L9.62 5.29 L12.45 3.66 L15.12 7.41 L20.28 6.50 L21.51 2.06 L24.72 2.63 L24.35 7.22 L28.89 9.84 L32.68 7.23 L34.78 9.73 L31.55 13.01Z M25.50 20 A5.5 5.5 0 1 0 14.50 20 A5.5 5.5 0 1 0 25.50 20Z"/></symbol>
+ </defs>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="TTserwis - strona główna"><img src="img/logo.svg" width="200" height="46" alt="TTserwis"></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#oferta">Oferta</a>
+   <a href="#isd401">Serwonapędy ISD401</a>
+   <a href="#realizacje">Realizacje</a>
+   <a href="#usterki">Usterki</a>
+   <a href="#o-nas">O nas</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="en" href="https://www.ttserwis.eu" hreflang="en" lang="en">EN</a>
+  </nav>
+  <a class="tel" href="tel:+48571211145"><svg aria-hidden="true"><use href="#tel"/></svg><span>571 211 145</span></a>
+  <button class="burger" type="button" aria-label="Otwórz menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-label="TTserwis">
+ <picture>
+  <source media="(max-width: 760px)" srcset="img/hero-tel-800.webp 800w, img/hero-tel-1200.webp 1200w, img/hero-tel-1600.webp 1600w" sizes="(max-aspect-ratio: 2/3) 67vh, 100vw">
+  <img src="img/hero-2000.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2000.webp 2000w, img/hero-2600.webp 2600w" sizes="100vw" width="2600" height="1733" alt="Serwisant podłącza przewody w skrzynce zaciskowej silnika podczas remontu" fetchpriority="high">
+ </picture>
+ <div class="wrap">
+  <div class="hero-txt">
+   <svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg>
+   <h1>Remonty maszyn i regeneracja serwonapędów, <span>żeby linia nie stała</span></h1>
+   <p class="lead">Serwosilniki, przekładnie, pompy próżniowe i etykieciarki w zakładach produkcyjnych i rozlewniach. Naprawiamy na miejscu awarii albo w naszym warsztacie w Wieprzu koło Żywca.</p>
+   <div class="hero-btn">
+    <a class="btn btn-red" href="#kontakt">Zapytaj o naprawę</a>
+    <a class="btn btn-line" href="tel:+48571211145"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń: 571 211 145</a>
+   </div>
+   <p class="miejsce">Darmowa wycena · gwarancja i serwis pogwarancyjny</p>
+  </div>
+ </div>
+</section>
+
+<div class="marki">
+ <div class="wrap">
+  <p>Naprawialiśmy silniki:</p>
+  <ul>
+   <li>Siemens</li><li>Indramat</li><li>Rexroth</li><li>Allen-Bradley</li><li>B&amp;R</li><li>SEW-Eurodrive</li><li>Krones by Kollmorgen</li><li>Sidel</li>
+  </ul>
+ </div>
+</div>
+
+<section id="oferta">
+ <div class="wrap oferta-g">
+  <div class="sek-h">
+   <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+   <h2>Co remontujemy i regenerujemy</h2>
+   <p>Zajmujemy się remontami i regeneracją maszyn i urządzeń w przemyśle, głównie spożywczym. Zamiast kupować nowy podzespół i czekać na dostawę, przywracamy sprawność temu, który już pracuje w Państwa linii.</p>
+   <p><a class="btn btn-dark" href="#kontakt">Zapytaj o darmową wycenę</a></p>
+  </div>
+  <ul class="uslugi">
+   <li><svg aria-hidden="true"><use href="#zab"/></svg><div><h3>Regeneracja serwonapędów ISD401</h3><p>Do etykieciarek KRONES: łożyska, uszczelnienia i zmodyfikowane kasety uszczelnień. Okresowe konserwacje uszczelnień.</p></div></li>
+   <li><svg aria-hidden="true"><use href="#zab"/></svg><div><h3>Serwosilniki i motoreduktory</h3><p>Przewijanie uzwojeń, wymiana łożysk i enkoderów, naprawa układu sterowania, ustawienie sprzężenia zwrotnego.</p></div></li>
+   <li><svg aria-hidden="true"><use href="#zab"/></svg><div><h3>Przekładnie mechaniczne</h3><p>Remonty przekładni zębatych, planetarnych i ślimakowych.</p></div></li>
+   <li><svg aria-hidden="true"><use href="#zab"/></svg><div><h3>Pompy próżniowe, wirniki i płyty</h3><p>Naprawa pomp próżniowych oraz regeneracja wirników i płyt.</p></div></li>
+   <li><svg aria-hidden="true"><use href="#zab"/></svg><div><h3>Etykieciarki i urządzenia w rozlewniach</h3><p>Kompleksowe remonty etykieciarek i innych maszyn linii rozlewniczej.</p></div></li>
+  </ul>
+ </div>
+</section>
+
+<section class="isd" id="isd401">
+ <div class="wrap isd-g">
+  <figure class="isd-foto">
+   <img src="img/isd401.webp" srcset="img/isd401-640.webp 640w, img/isd401.webp 1200w" sizes="(max-width: 600px) 92vw, 520px" width="1200" height="1200" alt="Serwonapęd po regeneracji w warsztacie TTserwis" loading="lazy">
+   <figcaption>Serwonapęd po regeneracji</figcaption>
+  </figure>
+  <div class="txt">
+   <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+   <h2>Serwonapędy ISD401 do etykieciarek KRONES</h2>
+   <p>Serwonapęd ISD401 obraca butelką podczas oklejania etykietą i pracuje bez przerwy. Gdy zużyją się oryginalne uszczelnienia, do środka dostaje się wilgoć. Kończy się to zatrzymaniem całej etykieciarki albo jej kosztowną naprawą. Regenerujemy te napędy od 2012 roku.</p>
+   <ol class="kroki">
+    <li><b>Demontaż</b> profesjonalnym zestawem ściągaczy hydraulicznych.</li>
+    <li><b>Wymiana łożysk i elementów uszczelniających</b> na nowe.</li>
+    <li><b>Modyfikacja kaset z uszczelnieniami</b>, która wydłuża żywotność łożysk.</li>
+    <li><b>Montaż i gwarancja</b> na wykonaną usługę, potem okresowe konserwacje uszczelnień.</li>
+   </ol>
+   <a class="btn btn-red" href="#kontakt">Zapytaj o regenerację ISD401</a>
+  </div>
+ </div>
+</section>
+
+<section id="realizacje">
+ <div class="wrap">
+  <div class="real-top">
+   <div class="sek-h">
+    <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+    <h2>Realizacje: od usterki do sprawnego silnika</h2>
+    <p>Wybrane naprawy serwosilników. Przy każdej opisujemy, z czym silnik do nas trafił i co zrobiliśmy.</p>
+   </div>
+   <div class="strz">
+    <button type="button" data-kier="-1" aria-label="Poprzednie realizacje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button type="button" data-kier="1" aria-label="Następne realizacje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+   </div>
+  </div>
+  <div class="tasma" id="tasma">
+   <article class="karta"><div class="fot"><img src="img/r-sidel.webp" width="506" height="1300" alt="Silnik SIDEL po naprawie" loading="lazy"></div><div class="opis"><h3>Sidel</h3><p class="typ">SKA.DDR.HAR.090.30</p><ul class="droga"><li><b>Usterka</b>Problemy z komunikacją.</li><li><b>Wykonano</b>Pomiar uzwojenia, naprawa układu sterowania, nowe łożyska i uszczelnienia, ustawione sprzężenie zwrotne.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-kollmorgen.webp" width="655" height="1300" alt="Silnik KRONES by KOLLMORGEN po remoncie" loading="lazy"></div><div class="opis"><h3>Krones by Kollmorgen</h3><p class="typ">BMHEB-3601-A</p><ul class="droga"><li><b>Usterka</b>Spalone uzwojenie, zatarte łożyska, uszkodzona powłoka ceramiczna pod uszczelnieniem.</li><li><b>Wykonano</b>Nowe łożyska, napylona nowa powłoka ceramiczna, ustawione sprzężenie zwrotne.</li></ul></div></article>
+   <article class="karta"><div class="fot pelne"><img src="img/r-siemens.webp" width="975" height="1300" alt="Tabliczka znamionowa silnika Siemens SIMOTICS" loading="lazy"></div><div class="opis"><h3>Siemens SIMOTICS</h3><p class="typ">1FK7022-5AK71-1LA3</p><ul class="droga"><li><b>Usterka</b>Spalony stojan.</li><li><b>Wykonano</b>Przewinięte uzwojenie, nowe łożyska, ustawione sprzężenie zwrotne.</li></ul></div></article>
+   
+   <article class="karta"><div class="fot pelne"><img src="img/r-indramat.webp" width="975" height="1300" alt="Tabliczka znamionowa silnika INDRAMAT" loading="lazy"></div><div class="opis"><h3>Indramat</h3><p class="typ">MKD071B-061-KG0-KN</p><ul class="droga"><li><b>Usterka</b>Silnik nie uruchamiał się, problemy z komunikacją.</li><li><b>Wykonano</b>Remont silnika i ustawienie sprzężenia zwrotnego.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-motoreduktor-sew.webp" width="834" height="1300" alt="Motoreduktor SEW po remoncie" loading="lazy"></div><div class="opis"><h3>Motoreduktor SEW</h3><p class="typ">FA37BCMP80S/KY/AK0H/SM1</p><ul class="droga"><li><b>Usterka</b>Komunikat "niebezpieczeństwo kolizji".</li><li><b>Wykonano</b>W serwomotorze łożyska, uszczelnienia i nowy enkoder; w motoreduktorze łożyska, uszczelnienia i tuleja drążona.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-rexroth.webp" width="1300" height="745" alt="Silnik REXROTH po remoncie" loading="lazy"></div><div class="opis"><h3>Rexroth</h3><p class="typ">KSM01.2B-061C-35N</p><ul class="droga"><li><b>Usterka</b>Silnik nie uruchamiał się, problemy z komunikacją.</li><li><b>Wykonano</b>Remont silnika, ustawienie sprzężenia zwrotnego, kontrola układu sterowania.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-allen-bradley.webp" width="758" height="1300" alt="Silnik Allen-Bradley po wymianie enkodera" loading="lazy"></div><div class="opis"><h3>Allen-Bradley</h3><p class="typ">VPL-B1304E-PJ12AA</p><ul class="droga"><li><b>Usterka</b>Problemy z komunikacją.</li><li><b>Wykonano</b>Nowe łożyska i enkoder (przetwornik mechaniczno-elektryczny).</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-br.webp" width="1300" height="602" alt="Silnik B&amp;R po naprawie" loading="lazy"></div><div class="opis"><h3>B&amp;R</h3><p class="typ">M2T6214890107</p><ul class="droga"><li><b>Usterka</b>Problemy z komunikacją.</li><li><b>Wykonano</b>Nowe łożyska i enkoder, ustawione sprzężenie zwrotne.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-sew-cmd.webp" width="925" height="1300" alt="Silnik SEW-EURODRIVE CMD po osuszeniu i remoncie" loading="lazy"></div><div class="opis"><h3>SEW-Eurodrive</h3><p class="typ">CMD138M/KTY/AS1H/SM10</p><ul class="droga"><li><b>Usterka</b>Silnik zalany olejem, problemy z komunikacją.</li><li><b>Wykonano</b>Osuszenie z oleju, nowe łożyska, ustawione sprzężenie zwrotne.</li></ul></div></article>
+   <article class="karta"><div class="fot"><img src="img/r-sew-cmsb.webp" width="1300" height="482" alt="Silnik SEW-EURODRIVE CMSB z przekładnią po remoncie" loading="lazy"></div><div class="opis"><h3>SEW-Eurodrive</h3><p class="typ">CMSB50S/BK/AK1H/SB1</p><ul class="droga"><li><b>Usterka</b>Silnik zalany olejem, problemy z komunikacją.</li><li><b>Wykonano</b>Remont silnika i przekładni (łożyska, uszczelniacze), ustawione sprzężenie zwrotne.</li></ul></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="usterki" id="usterki">
+ <div class="wrap">
+  <div class="sek-h">
+   <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+   <h2>Tak wygląda napęd, do którego dostała się wilgoć</h2>
+   <p>Typowe uszkodzenia, które widzimy po otwarciu serwonapędów. Woda przedostaje się przez zużyte uszczelnienia i niszczy wał, łożyska i elektronikę. Każde z nich regenerujemy.</p>
+  </div>
+  <div class="siatka">
+   <figure><div class="fot"><img src="img/u-1.webp" width="569" height="1100" alt="Korozja wałka wirnika serwonapędu" loading="lazy"></div><figcaption>Korozja wirnika</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-2.webp" width="825" height="1100" alt="Wyciek przez uszczelnienie do wnętrza serwonapędu" loading="lazy"></div><figcaption>Wyciek przez uszczelnienie</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-3.webp" width="842" height="1100" alt="Zużyty wałek i skorodowane łożysko" loading="lazy"></div><figcaption>Zużyty wałek i skorodowane łożysko</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-4.webp" width="1023" height="1100" alt="Uszkodzone łożysko" loading="lazy"></div><figcaption>Uszkodzenie łożyska</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-5.webp" width="1100" height="1085" alt="Zużyte i skorodowane uszczelnienie serwonapędu" loading="lazy"></div><figcaption>Zużyte i skorodowane uszczelnienie</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-6.webp" width="759" height="1100" alt="Skutki nieszczelności na uszczelnieniu" loading="lazy"></div><figcaption>Skutki nieszczelności na uszczelnieniu</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-7.webp" width="822" height="1100" alt="Korozja wewnątrz silnika" loading="lazy"></div><figcaption>Korozja wewnątrz silnika</figcaption></figure>
+   <figure><div class="fot"><img src="img/u-8.webp" width="825" height="1100" alt="Płytka wysokiego napięcia uszkodzona przez wodę" loading="lazy"></div><figcaption>Woda na płytce wysokiego napięcia</figcaption></figure>
+  </div>
+  <div class="dalej">
+   <p>Okresowa konserwacja uszczelnień pomaga uniknąć takich uszkodzeń i nieplanowanego zatrzymania linii. Zapytaj, co możemy zrobić z Twoim napędem.</p>
+   <a class="btn btn-red" href="#kontakt">Zapytaj o konserwację</a>
+  </div>
+ </div>
+</section>
+
+<section class="onas" id="o-nas">
+ <div class="wrap onas-g">
+  <div>
+   <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+   <blockquote>Pomagamy, doradzamy, <span>naprawiamy.</span></blockquote>
+   <p class="podpis">Tomasz Krajcarz i Tomasz Ficoń, TTserwis</p>
+   <p>Naszym celem jest pomoc firmom, którym zepsuła się maszyna potrzebna do pracy. Naprawa albo regeneracja podzespołu skraca przestój całego zakładu, a to zmniejsza straty. Zespół tworzą ludzie z ponad 20-letnim doświadczeniem w remontach wysoko wyspecjalizowanych maszyn.</p>
+  </div>
+  <div class="filary">
+   <div><h3>Na miejscu albo w warsztacie</h3><p>Naprawiamy w zakładzie, w którym wystąpiła awaria, albo w warsztacie stacjonarnym w Wieprzu (woj. śląskie, powiat żywiecki).</p></div>
+   <div><h3>Części do regeneracji</h3><p>Mamy dostęp do części służących do regeneracji podzespołów.</p></div>
+   <div><h3>Precyzyjne pomiary</h3><p>Naprawy wykonujemy ze specjalistycznymi narzędziami pomiarowymi.</p></div>
+   <div><h3>Gwarancja i serwis pogwarancyjny</h3><p>Na wykonane usługi udzielamy pełnej gwarancji i zapewniamy obsługę pogwarancyjną.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap kontakt-g">
+  <div>
+   <div class="sep"><svg class="wezly" aria-hidden="true"><use href="#wezly"/></svg></div>
+   <h2>Szybko, sprawnie, terminowo</h2>
+   <p style="margin-top:18px;color:var(--mut)">Zadzwoń albo napisz, co się zepsuło. Uzgodnimy szczegóły naprawy i przygotujemy bezpłatną wycenę. Doradzimy też w sprawie transportu podzespołu.</p>
+   <ul class="dane">
+    <li><svg aria-hidden="true"><use href="#tel"/></svg><div><a href="tel:+48571211145">+48 571 211 145</a><br><a href="tel:+48505714510">+48 505 714 510</a></div></li>
+    <li><svg aria-hidden="true"><use href="#mail"/></svg><div><a href="mailto:ttserwispl@gmail.com">ttserwispl@gmail.com</a></div></li>
+    <li><svg aria-hidden="true"><use href="#pin"/></svg><div>ul. Żywiecka 276, 34-382 Wieprz<small>woj. śląskie, powiat żywiecki</small><a href="https://www.google.com/maps/search/?api=1&amp;query=Żywiecka+276+34-382+Wieprz" target="_blank" rel="noopener">Pokaż na mapie</a></div></li>
+   </ul>
+  </div>
+  <form id="formularz" novalidate>
+   <h3>Zapytanie o naprawę</h3>
+   <label>Firma<input name="firma" autocomplete="organization"></label>
+   <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
+   <label class="cala">E-mail<input name="email" type="email" autocomplete="email"></label>
+   <label class="cala">Urządzenie (producent i typ z tabliczki)<input name="urzadzenie" placeholder="np. Krones ISD401, SEW CMD138M"></label>
+   <label class="cala">Co się dzieje z urządzeniem?<textarea name="opis"></textarea></label>
+   <div class="form-dol"><button class="btn btn-red" type="submit">Wyślij zapytanie</button><p>Zdjęcie tabliczki znamionowej przyspieszy wycenę.</p></div>
+   <p class="info" id="info" hidden>To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="stopka-g">
+   <div><img src="img/logo.svg" width="200" height="46" alt="TTserwis" loading="lazy"><p style="margin-top:14px">Remonty maszyn i regeneracja podzespołów dla przemysłu.</p></div>
+   <div><h4>Firma</h4><ul><li>TTserwis Tomasz Krajcarz, Tomasz Ficoń S.C.</li><li>ul. Żywiecka 276, 34-382 Wieprz</li><li>NIP 5532575666</li><li>REGON 520854640</li></ul></div>
+   <div><h4>Kontakt</h4><ul><li><a href="tel:+48571211145">+48 571 211 145</a></li><li><a href="tel:+48505714510">+48 505 714 510</a></li><li><a href="mailto:ttserwispl@gmail.com">ttserwispl@gmail.com</a></li></ul></div>
+   <div><h4>Na stronie</h4><ul><li><a href="#oferta">Oferta</a></li><li><a href="#isd401">Serwonapędy ISD401</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#usterki">Usterki</a></li><li><a href="https://www.ttserwis.eu" hreflang="en">English</a></li></ul></div>
+  </div>
+  <div class="stopka-d">
+   <p>© 2026 TTserwis. Zdjęcie na pierwszym ekranie poglądowe: Houghton International, CC BY-SA 3.0.</p>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ttserwis.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var top=document.getElementById('top'),b=top.querySelector('.burger');
+ b.addEventListener('click',function(){var o=top.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');document.body.style.overflow=o?'hidden':''});
+ top.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.style.overflow=''})});
+ var t=document.getElementById('tasma');
+ document.querySelectorAll('.strz button').forEach(function(x){x.addEventListener('click',function(){var k=t.querySelector('.karta');t.scrollBy({left:(k.offsetWidth+24)*+x.dataset.kier,behavior:'smooth'})})});
+ var d=false,sx=0,sl=0,ruch=0;
+ t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;ruch=0;sx=e.clientX;sl=t.scrollLeft;t.classList.add('ciag')});
+ window.addEventListener('pointermove',function(e){if(!d)return;ruch=Math.abs(e.clientX-sx);t.scrollLeft=sl-(e.clientX-sx)});
+ window.addEventListener('pointerup',function(){if(!d)return;d=false;var p=t.scrollLeft;t.classList.remove('ciag');t.scrollLeft=p});
+ t.addEventListener('click',function(e){if(ruch>5){e.preventDefault();e.stopPropagation()}},true);
+ document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();document.getElementById('info').hidden=false});
+})();
+</script>
+</body>
+</html>
